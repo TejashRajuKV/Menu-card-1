@@ -1,0 +1,122 @@
+.card-container {
+    background-color: #fff;
+    display: flex;
+    border-radius: 15px;
+    box-shadow: 0 0 20px 
+    overflow: hidden;
+    max-width: 600px;
+    width : 100%;
+}
+body {
+    background-color: #faebd7;
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;  
+    align-items: center;    
+}
+.card-image {
+    flex: 1 1 50%;
+    background: #eee;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-details {
+    flex: 1 1 50%;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-details h4 {
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 3px;
+    line-height:0.6cap ;
+    font-size: 14px;
+    margin-bottom: 18px;
+    font-weight: 400;
+}
+
+.card-details h1 {
+    font-size: 2rem;
+    letter-spacing:3px ;
+    font-family: "Poppins" ;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.2cap;
+    color: #212121;
+}
+
+.card-details p {
+    color: hsl(212, 21%, 14%);
+    font-size: 1rem;
+    margin-bottom: 28px;
+    line-height:2cap;
+}
+
+.price-section {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.price-section .price {
+    color: #3c8067;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.price-section .old-price {
+    color: #7d7d7d;
+    text-decoration: line-through;
+    font-size: 1rem;
+}
+
+.btn {
+    background-color: #3c8067;
+    color: #fff;
+    border: 10px;
+    border-radius: 8px;
+    padding: 14px 0;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 200px;
+}
+
+a {
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+        max-width: 98vw;
+        width: 98vw;
+        border-radius: 0;
+    }
+    .card-details {
+        padding: 16px;
+    }
+    .card-image img {
+        width: 100%;
+        height: auto;
+        max-height: 240px;
+        object-fit: cover;
+        display: block;
+    }
+}
+
